@@ -10,7 +10,7 @@ The popular functions are below
 1. Peek
 1. IsEmty
 
-You can build a queue using array of linked list. But again library is available on every languages. 
+You can build a queue using array or linked list. But again library is available on every languages. 
 
 Use case
 1. Using shared resources like network printer, processor chips. 
